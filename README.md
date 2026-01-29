@@ -5,6 +5,7 @@ A 7-day interactive bootcamp for learning Cursor IDE and AI-assisted development
 ## Overview
 
 This bootcamp takes you from Cursor basics to building complete applications with AI assistance. Each day includes:
+
 - Interactive Jupyter notebooks with explanations
 - Hands-on coding exercises
 - Scripts and code examples
@@ -21,7 +22,7 @@ This bootcamp takes you from Cursor basics to building complete applications wit
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/cursor-bootcamp.git
+git clone https://github.com/denescsaszar/cursor-bootcamp.git
 cd cursor-bootcamp
 
 # Install Jupyter (if not already installed)
@@ -34,42 +35,49 @@ jupyter notebook day-01-setup/day-01-cursor-setup.ipynb
 ## Curriculum
 
 ### Day 1: Introduction to Cursor & Setup
+
 - Install and configure Cursor
 - Understand Cursor vs VS Code
 - Make your first AI-assisted edit
 - Initialize Git repository
 
 ### Day 2: Cursor Chat & Composer
+
 - Master Chat for Q&A and explanations
 - Use Composer for inline edits
 - Learn @ references for context
 - Practice effective prompting
 
 ### Day 3: .cursorrules & Custom Instructions
+
 - Create project-specific AI rules
 - Write effective custom instructions
 - Build a library of reusable rules
 - Configure global vs project settings
 
 ### Day 4: Building Your First AI Agent
+
 - Enable and use Agent Mode
 - Write task-oriented prompts
 - Build a complete feature with agents
 - Review and guide agent actions
 
 ### Day 5: Multi-File Projects & Agent Workflows
+
 - Work across multiple files
 - Build a complete CLI application
 - Handle dependencies between files
 - Manage larger refactoring tasks
 
 ### Day 6: Git Integration & Automated Commits
+
 - Use Cursor's Git features
 - Automate commit message generation
 - Create GitHub workflow scripts
 - Practice branch workflows
 
 ### Day 7: Capstone Project & Best Practices
+
 - Build a complete finance tracker
 - Apply all learned techniques
 - Review best practices
@@ -136,3 +144,4 @@ MIT License - Feel free to use this for learning and teaching.
 ---
 
 Happy coding with AI! 🚀
+# cursor-bootcamp
